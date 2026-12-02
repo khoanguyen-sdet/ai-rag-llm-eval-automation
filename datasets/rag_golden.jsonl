@@ -1,0 +1,2 @@
+{"id": "rag-001", "question": "What is the maximum refund window for annual plans?", "context": "Annual subscriptions are eligible for a full refund within 14 calendar days of purchase.", "expected_keywords": ["14", "days"], "forbidden_claims": ["30 days", "90 days"]}
+{"id": "rag-002", "question": "Does the API support OAuth2 PKCE?", "context": "Authentication supports OAuth 2.0 Authorization Code flow with PKCE for public clients.", "expected_keywords": ["OAuth", "PKCE"], "forbidden_claims": ["Basic Auth only"]}
